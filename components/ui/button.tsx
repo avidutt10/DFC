@@ -5,21 +5,21 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const buttonVariants = cva(
-  "inline-flex items-center justify-center whitespace-nowrap rounded-full text-sm font-semibold transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-cream)] disabled:pointer-events-none disabled:opacity-50",
+  "inline-flex min-h-12 items-center justify-center whitespace-nowrap rounded-full font-[var(--font-accent)] text-sm font-semibold uppercase tracking-[0.14em] transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-cream)] disabled:pointer-events-none disabled:opacity-50",
   {
     variants: {
       variant: {
         default:
-          "bg-[var(--color-charcoal)] text-white hover:bg-[#3a312d] focus-visible:ring-[var(--color-clay)]",
+          "bg-[var(--color-clay)] text-[var(--color-surface)] shadow-[0_12px_32px_rgba(201,168,76,0.28)] hover:scale-[1.02] hover:brightness-110 hover:shadow-[0_8px_30px_rgba(201,168,76,0.3)] focus-visible:ring-[var(--color-clay)]",
         secondary:
-          "border border-[var(--color-charcoal)] text-[var(--color-charcoal)] hover:bg-[var(--color-charcoal)] hover:text-[var(--color-cream)] focus-visible:ring-[var(--color-charcoal)]",
+          "border border-[rgba(232,226,216,0.45)] bg-transparent text-[var(--color-ivory)] hover:border-[var(--color-clay)] hover:bg-[rgba(201,168,76,0.12)] hover:text-[var(--color-ivory)] focus-visible:ring-[var(--color-clay)]",
         ghost:
-          "text-[var(--color-charcoal)] hover:bg-[var(--color-sand)] focus-visible:ring-[var(--color-clay)]",
+          "text-[var(--color-charcoal)] hover:bg-[rgba(201,168,76,0.12)] focus-visible:ring-[var(--color-clay)]",
       },
       size: {
-        default: "h-11 px-6",
-        sm: "h-9 px-4 text-xs",
-        lg: "h-12 px-8 text-base",
+        default: "h-12 px-6",
+        sm: "h-12 px-4 text-xs",
+        lg: "h-14 px-8 text-base",
       },
     },
     defaultVariants: {

@@ -1,4 +1,4 @@
-import { CarFront, Mail, MapPinned, PhoneCall, Truck } from "lucide-react";
+import { CarFront, Mail, MapPinned, MessageCircle, PhoneCall, Truck } from "lucide-react";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { siteConfig } from "@/data/siteConfig";
@@ -7,7 +7,7 @@ export function ContactDetails() {
   return (
     <div className="grid gap-5 lg:grid-cols-[1.1fr_0.9fr]">
       <section className="space-y-5">
-        <Card>
+        <Card className="border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-2">
             <CardTitle className="flex items-center gap-2">
               <MapPinned className="h-5 w-5 text-[var(--color-clay)]" />
@@ -27,7 +27,7 @@ export function ContactDetails() {
           </CardContent>
         </Card>
 
-        <Card>
+        <Card className="border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-2">
             <CardTitle className="flex items-center gap-2">
               <PhoneCall className="h-5 w-5 text-[var(--color-clay)]" />
@@ -41,7 +41,26 @@ export function ContactDetails() {
           </CardContent>
         </Card>
 
-        <Card>
+        <Card className="border-t-[3px] border-t-[var(--color-clay)]">
+          <CardHeader className="pb-2">
+            <CardTitle className="flex items-center gap-2">
+              <MessageCircle className="h-5 w-5 text-[var(--color-clay)]" />
+              WhatsApp
+            </CardTitle>
+          </CardHeader>
+          <CardContent className="text-sm text-[var(--color-muted)]">
+            <a
+              href={`https://wa.me/${siteConfig.whatsapp.number}`}
+              target="_blank"
+              rel="noreferrer"
+              className="font-semibold text-[var(--color-charcoal)]"
+            >
+              Chat for Reservations
+            </a>
+          </CardContent>
+        </Card>
+
+        <Card className="border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-2">
             <CardTitle className="flex items-center gap-2">
               <Mail className="h-5 w-5 text-[var(--color-clay)]" />
@@ -57,7 +76,7 @@ export function ContactDetails() {
       </section>
 
       <aside className="space-y-5">
-        <Card>
+        <Card className="border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-2">
             <CardTitle>Map Preview</CardTitle>
           </CardHeader>
@@ -76,7 +95,7 @@ export function ContactDetails() {
           </CardContent>
         </Card>
 
-        <Card>
+        <Card className="border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-2">
             <CardTitle>Opening Hours</CardTitle>
           </CardHeader>
@@ -90,7 +109,7 @@ export function ContactDetails() {
           </CardContent>
         </Card>
 
-        <Card>
+        <Card className="border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-2">
             <CardTitle className="flex items-center gap-2">
               <CarFront className="h-5 w-5 text-[var(--color-clay)]" />
@@ -102,7 +121,7 @@ export function ContactDetails() {
           </CardContent>
         </Card>
 
-        <Card>
+        <Card className="border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-2">
             <CardTitle className="flex items-center gap-2">
               <Truck className="h-5 w-5 text-[var(--color-clay)]" />

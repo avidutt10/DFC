@@ -13,6 +13,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { cn } from "@/lib/utils";
+import { Reveal } from "@/components/shared/reveal";
 
 const categoryLabel = {
   food: "Food",
@@ -26,32 +27,35 @@ export function GalleryGrid() {
 
   return (
     <Dialog>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3">
         {galleryImages.map((image, index) => (
-          <DialogTrigger asChild key={image.id}>
-            <button
-              type="button"
-              onClick={() => setActiveId(image.id)}
-              className={cn(
-                "group relative overflow-hidden rounded-2xl border border-[var(--color-border)]",
-                index % 5 === 0 ? "sm:col-span-2 lg:col-span-2" : "",
-              )}
-            >
-              <div className="relative h-64 sm:h-72">
-                <Image
-                  src={image.src}
-                  alt={image.alt}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-black/5 opacity-90" />
-                <div className="absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-[var(--color-charcoal)]">
-                  {categoryLabel[image.category]}
+          <Reveal key={image.id} delay={index * 0.06} y={18}>
+            <DialogTrigger asChild>
+              <button
+                type="button"
+                onClick={() => setActiveId(image.id)}
+                className={cn(
+                  "group relative block w-full overflow-hidden rounded-[1.5rem] border border-[var(--color-border)] bg-[var(--color-sand)]",
+                  index % 5 === 0 ? "sm:col-span-2 lg:col-span-2" : "",
+                )}
+              >
+                <div className="relative h-64 sm:h-72">
+                  <Image
+                    src={image.src}
+                    alt={image.alt}
+                    fill
+                    sizes="(max-width: 768px) 50vw, (max-width: 1200px) 50vw, 33vw"
+                    className="image-warm object-cover transition-transform duration-500 group-hover:scale-105"
+                    unoptimized
+                  />
+                  <div className="absolute inset-0 bg-[rgba(6,14,28,0.24)] opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                  <div className="absolute bottom-4 left-4 rounded-full bg-[rgba(6,14,28,0.76)] px-3 py-1 font-[var(--font-accent)] text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--color-ivory)] opacity-0 transition duration-300 group-hover:opacity-100">
+                    {categoryLabel[image.category]}
+                  </div>
                 </div>
-              </div>
-            </button>
-          </DialogTrigger>
+              </button>
+            </DialogTrigger>
+          </Reveal>
         ))}
       </div>
 
@@ -66,8 +70,9 @@ export function GalleryGrid() {
             alt={activeImage.alt}
             fill
             sizes="90vw"
-            className="object-cover"
+            className="image-warm object-cover"
             priority
+            unoptimized
           />
         </div>
       </DialogContent>

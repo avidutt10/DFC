@@ -9,22 +9,28 @@ import { siteConfig } from "@/data/siteConfig";
 export function StoryPreview() {
   return (
     <section className="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-      <Reveal>
-        <ResponsiveImage
-          src={siteConfig.about.interiorImages[0].src}
-          alt={siteConfig.about.interiorImages[0].alt}
-          className="h-[280px] sm:h-[420px]"
-          sizes="(max-width: 1024px) 100vw, 45vw"
-        />
+      <Reveal y={30}>
+        <div className="group">
+          <ResponsiveImage
+            src={siteConfig.about.interiorImages[0].src}
+            alt={siteConfig.about.interiorImages[0].alt}
+            className="h-[280px] sm:h-[420px]"
+            sizes="(max-width: 1024px) 100vw, 45vw"
+          />
+        </div>
       </Reveal>
-      <Reveal delay={0.1}>
+      <Reveal delay={0.1} y={30}>
         <div className="space-y-6">
           <SectionHeading
             eyebrow="Our Story"
             title="Built Around Seasonality and Warm Service"
             description={siteConfig.storyPreview}
           />
-          <Button asChild variant="secondary">
+          <Button
+            asChild
+            variant="ghost"
+            className="border border-[var(--color-charcoal)] bg-transparent text-[var(--color-charcoal)] hover:bg-[var(--color-charcoal)] hover:text-[var(--color-ivory)]"
+          >
             <Link href="/about">Learn More About Us</Link>
           </Button>
         </div>

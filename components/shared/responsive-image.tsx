@@ -25,7 +25,7 @@ export function ResponsiveImage({
         fill
         sizes={sizes}
         priority={priority}
-        className="object-cover transition-transform duration-500 hover:scale-[1.03]"
+        className="image-warm object-cover transition-transform duration-500 group-hover:scale-[1.03] hover:scale-[1.03]"
       />
     </div>
   );

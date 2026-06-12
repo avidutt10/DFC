@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function GalleryPage() {
   return (
-    <div className="space-y-10">
+    <div className="-mx-4 space-y-10 sm:-mx-6">
       <PageHero
         eyebrow="Visual Story"
         title="Inside Diarch Food Court"

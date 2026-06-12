@@ -12,10 +12,13 @@ const AccordionItem = React.forwardRef<
   React.ElementRef<typeof AccordionPrimitive.Item>,
   React.ComponentPropsWithoutRef<typeof AccordionPrimitive.Item>
 >(({ className, ...props }, ref) => (
-  <AccordionPrimitive.Item
-    ref={ref}
-    className={cn("rounded-xl border border-[var(--color-border)] bg-white/80 px-4", className)}
-    {...props}
+    <AccordionPrimitive.Item
+      ref={ref}
+      className={cn(
+        "rounded-[1.5rem] border border-[var(--color-border)] bg-[color:color-mix(in_oklab,var(--color-cream)_82%,white)] px-5",
+        className,
+      )}
+      {...props}
   />
 ));
 AccordionItem.displayName = "AccordionItem";
@@ -28,7 +31,7 @@ const AccordionTrigger = React.forwardRef<
     <AccordionPrimitive.Trigger
       ref={ref}
       className={cn(
-        "flex flex-1 items-center justify-between py-4 text-left text-sm font-semibold text-[var(--color-charcoal)] transition-all hover:text-[var(--color-clay)] [&[data-state=open]>svg]:rotate-180",
+        "flex min-h-12 flex-1 items-center justify-between py-4 text-left font-[var(--font-accent)] text-sm font-semibold uppercase tracking-[0.08em] text-[var(--color-charcoal)] transition-all hover:text-[var(--color-clay)] [&[data-state=open]>svg]:rotate-180",
         className,
       )}
       {...props}

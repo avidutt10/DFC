@@ -29,13 +29,13 @@ type MenuItemCardProps = {
 
 export function MenuItemCard({ item }: MenuItemCardProps) {
   return (
-    <Card className="bg-white">
+    <Card className="h-full border-t-[3px] border-t-[var(--color-clay)] bg-[color:color-mix(in_oklab,var(--color-cream)_84%,white)]">
       <CardContent className="space-y-4 p-5">
         <div className="flex items-start justify-between gap-3">
           <h3 className="font-[var(--font-heading)] text-2xl text-[var(--color-charcoal)]">
             {item.name}
           </h3>
-          <span className="text-lg font-semibold text-[var(--color-charcoal)]">Rs. {item.price}</span>
+          <span className="text-lg font-semibold text-[var(--color-clay)]">₹{item.price}</span>
         </div>
         <p className="text-sm leading-7 text-[var(--color-muted)]">{item.description}</p>
         <div className="flex flex-wrap gap-2">

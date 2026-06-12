@@ -6,6 +6,7 @@ import { HeroSection } from "@/components/home/hero-section";
 import { HoursLocationPreview } from "@/components/home/hours-location-preview";
 import { StoryPreview } from "@/components/home/story-preview";
 import { TestimonialsSection } from "@/components/home/testimonials-section";
+import { TrustBar } from "@/components/layout/trust-bar";
 import { ReservationCta } from "@/components/shared/reservation-cta";
 
 export const metadata: Metadata = {
@@ -18,6 +19,7 @@ export default function HomePage() {
   return (
     <div className="space-y-16">
       <HeroSection />
+      <TrustBar />
       <FeaturedDishes />
       <StoryPreview />
       <GalleryPreview />

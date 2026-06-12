@@ -17,15 +17,15 @@ export function MobileMenuDrawer() {
     <Sheet>
       <SheetTrigger asChild>
         <Button variant="ghost" size="sm" className="md:hidden" aria-label="Open navigation menu">
-          <Menu className="h-5 w-5" />
+          <Menu className="h-5 w-5 text-[var(--color-ivory)]" />
         </Button>
       </SheetTrigger>
       <SheetContent>
         <SheetHeader>
-          <p className="font-[var(--font-heading)] text-2xl text-[var(--color-charcoal)]">
+          <p className="font-[var(--font-heading)] text-2xl text-[var(--color-ivory)]">
             {siteConfig.name}
           </p>
-          <p className="mt-2 max-w-sm text-sm text-[var(--color-muted)]">
+          <p className="mt-2 max-w-sm text-sm text-[rgba(232,226,216,0.72)]">
             {siteConfig.shortDescription}
           </p>
         </SheetHeader>
@@ -37,10 +37,10 @@ export function MobileMenuDrawer() {
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  "block rounded-xl px-4 py-3 text-sm font-medium transition-colors",
+                  "block rounded-2xl px-4 py-3 font-[var(--font-accent)] text-sm font-semibold uppercase tracking-[0.12em] transition-colors",
                   isActive
-                    ? "bg-[var(--color-charcoal)] text-white"
-                    : "text-[var(--color-charcoal)] hover:bg-[var(--color-sand)]",
+                    ? "bg-[rgba(26,35,126,0.92)] text-[var(--color-ivory)]"
+                    : "text-[rgba(232,226,216,0.82)] hover:bg-[rgba(201,168,76,0.12)] hover:text-[var(--color-ivory)]",
                 )}
               >
                 {link.label}
@@ -50,7 +50,7 @@ export function MobileMenuDrawer() {
         </nav>
         <div className="mt-8">
           <Button asChild className="w-full">
-            <Link href={siteConfig.ctas.primary.href}>{siteConfig.ctas.primary.label}</Link>
+            <Link href={siteConfig.ctas.primary.href}>Reserve on WhatsApp</Link>
           </Button>
         </div>
       </SheetContent>

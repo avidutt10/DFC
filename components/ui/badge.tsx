@@ -4,14 +4,16 @@ import { cva, type VariantProps } from "class-variance-authority";
 import { cn } from "@/lib/utils";
 
 const badgeVariants = cva(
-  "inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-medium transition-colors",
+  "inline-flex items-center rounded-full border px-2.5 py-1 font-[var(--font-accent)] text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors",
   {
     variants: {
       variant: {
         default:
-          "border-[var(--color-clay)] bg-[color:color-mix(in_oklab,var(--color-clay)_16%,white)] text-[var(--color-charcoal)]",
+          "border-[rgba(201,168,76,0.36)] bg-[color:color-mix(in_oklab,var(--color-clay)_15%,white)] text-[var(--color-surface)]",
+        outline:
+          "border-[var(--color-border)] bg-transparent text-[var(--color-muted)]",
         subtle:
-          "border-[var(--color-border)] bg-[var(--color-sand)] text-[var(--color-muted)]",
+          "border-[#1A237E] bg-[#E8EAF6] text-[#1A237E]",
       },
     },
     defaultVariants: {

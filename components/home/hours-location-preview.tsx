@@ -9,7 +9,7 @@ export function HoursLocationPreview() {
   return (
     <section className="grid gap-4 md:grid-cols-2">
       <Reveal>
-        <Card className="h-full">
+        <Card className="h-full border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-3">
             <CardTitle className="flex items-center gap-2">
               <Clock3 className="h-5 w-5 text-[var(--color-clay)]" />
@@ -27,7 +27,7 @@ export function HoursLocationPreview() {
         </Card>
       </Reveal>
       <Reveal delay={0.08}>
-        <Card className="h-full">
+        <Card className="h-full border-t-[3px] border-t-[var(--color-clay)]">
           <CardHeader className="pb-3">
             <CardTitle className="flex items-center gap-2">
               <MapPin className="h-5 w-5 text-[var(--color-clay)]" />

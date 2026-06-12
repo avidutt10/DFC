@@ -44,8 +44,8 @@ export function FeaturedDishes() {
       </Reveal>
       <div className="grid gap-4 md:grid-cols-3">
         {featuredItems.map((item, index) => (
-          <Reveal key={item.id} delay={index * 0.05}>
-            <Card className="h-full transition-transform duration-300 hover:-translate-y-1">
+          <Reveal key={item.id} delay={index * 0.1} y={30}>
+            <Card className="h-full border-t-[3px] border-t-[var(--color-clay)]">
               <CardHeader className="pb-4">
                 <CardTitle>{item.name}</CardTitle>
                 <p className="text-sm text-[var(--color-muted)]">{item.description}</p>
@@ -64,8 +64,8 @@ export function FeaturedDishes() {
                     </Badge>
                   ))}
                 </div>
-                <span className="font-[var(--font-heading)] text-2xl text-[var(--color-charcoal)]">
-                  Rs. {item.price}
+                <span className="font-[var(--font-heading)] text-2xl text-[var(--color-clay)]">
+                  ₹{item.price}
                 </span>
               </CardContent>
             </Card>

@@ -6,7 +6,7 @@ import { PageHero } from "@/components/shared/page-hero";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Find Diarch Food Court address, phone, email, opening hours, and location details.",
+    "Find Diarch Food Court address, phone, WhatsApp, email, opening hours, and location details.",
 };
 
 export default function ContactPage() {

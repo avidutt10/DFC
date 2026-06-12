@@ -1,16 +1,21 @@
 @import "tailwindcss";
 
 :root {
-  --color-background: #f8f5ef;
-  --color-foreground: #211d1a;
-  --font-sans: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
-  --font-heading: "Cormorant Garamond", "Times New Roman", serif;
-  --color-charcoal: #211d1a;
-  --color-cream: #f8f5ef;
-  --color-sand: #efe6d8;
-  --color-clay: #a25f36;
-  --color-muted: #6e6258;
-  --color-border: #dbcdbb;
+  --color-background: #f8f5f0;
+  --color-foreground: #10203a;
+  --color-charcoal: #1a237e;
+  --color-cream: #faf8f5;
+  --color-sand: #efe7db;
+  --color-clay: #c9a84c;
+  --color-muted: #5b6679;
+  --color-border: #d0c8b8;
+  --color-surface: #060e1c;
+  --color-surface-soft: #112040;
+  --color-ivory: #f8f5f0;
+  --color-ivory-strong: #e8e2d8;
+  --font-fallback-sans: "Segoe UI", "Avenir Next", sans-serif;
+  --font-fallback-heading: "Times New Roman", serif;
+  --font-fallback-accent: "Arial", sans-serif;
 }
 
 @theme {
@@ -41,16 +46,20 @@
 }
 
 body {
-  background: radial-gradient(circle at 10% 10%, #f3eadc, var(--color-background) 45%);
+  background:
+    radial-gradient(circle at 12% 12%, rgba(201, 168, 76, 0.16), transparent 36%),
+    radial-gradient(circle at 88% 0%, rgba(17, 32, 64, 0.09), transparent 40%),
+    var(--color-background);
   color: var(--color-foreground);
-  font-family: var(--font-sans), sans-serif;
+  font-family: var(--font-sans), var(--font-fallback-sans);
 }
 
 h1,
 h2,
 h3,
 h4 {
-  font-family: var(--font-heading), serif;
+  font-family: var(--font-heading), var(--font-fallback-heading);
+  letter-spacing: 0.01em;
 }
 
 html {
@@ -59,4 +68,13 @@ html {
 
 a {
   color: inherit;
+}
+
+::selection {
+  background: rgba(201, 168, 76, 0.26);
+  color: var(--color-surface);
+}
+
+.image-warm {
+  filter: brightness(0.95) saturate(1.1) sepia(0.08);
 }

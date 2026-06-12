@@ -17,7 +17,7 @@ export const siteConfig = {
   brandMessage: "Serving Patna since 2017 with great food and heartfelt hospitality.",
   ctas: {
     primary: {
-      label: "Book a Table",
+      label: "Reserve a Table",
       href: "/reservations",
     },
     secondary: {
@@ -43,6 +43,10 @@ export const siteConfig = {
   mapEmbedUrl:
     "https://www.google.com/maps?q=NH-98%2C%20Bhusaula%20Danapur%20Chowk%2C%20Patna%2C%20Bihar&output=embed",
   phone: "+91 90607 94922",
+  whatsapp: {
+    number: "919060794922",
+    bookingMessage: "Hi, I'd like to make a reservation at Diarch Food Court.",
+  },
   email: "info@thearchrestaurant.in",
   reservationFormAction: "https://formsubmit.co/info@thearchrestaurant.in",
   hours: [
@@ -65,7 +69,7 @@ export const siteConfig = {
   deliveryNotes:
     "For delivery and takeaway availability, please call us directly.",
   reservationNotes: [
-    "For large groups and special occasions, contact us at info@thearchrestaurant.in.",
+    "For large groups and special occasions, contact us on WhatsApp at +91 90607 94922.",
     "We hold tables for 15 minutes after the reservation time.",
     "Please share dietary preferences while booking so we can prepare accordingly.",
   ],
@@ -78,8 +82,7 @@ export const siteConfig = {
       name: "The Arch Kitchen Promise",
       role: "Fresh Ingredients, Honest Cooking, Consistent Taste",
       bio: "Every plate at The Arch is prepared fresh with careful prep, balanced spices, and strict hygiene standards so families can enjoy dependable flavor at every visit.",
-      image:
-        "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1200&q=80",
+      image: "/about-commitment.png",
     },
     values: [
       "Consistent quality and taste from kitchen to table",
